@@ -187,6 +187,7 @@ class TimeEntryController extends Controller
         $timeEntriesQuery = $this->getTimeEntriesQuery($organization, $request, $member);
         $timeEntriesQuery->with([
             'task',
+            'description',
             'client',
             'project',
             'user',
